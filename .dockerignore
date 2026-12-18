@@ -1,0 +1,11 @@
+.ven
+.env
+data
+results
+weights
+gfpgan
+external
+logs
+**/__pycache__
+*.mp4
+*.zip

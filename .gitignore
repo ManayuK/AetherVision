@@ -1,0 +1,16 @@
+.env
+.ven/
+__pycache__/
+*.pyc
+data/
+results/
+weights/
+gfpgan/
+external/
+logs/
+*.mp4
+*.zip
+*:Zone.Identifier
+inputs/
+outputs/
+Real-ESRGAN/
